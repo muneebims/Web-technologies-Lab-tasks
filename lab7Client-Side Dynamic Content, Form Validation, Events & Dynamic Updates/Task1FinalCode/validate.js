@@ -39,16 +39,14 @@ function escapeHTML(value){
 submitBtn.addEventListener("click",()=>{
     console.log("Register Now button clicked.");
 });
-
 nameInput.addEventListener("input",()=>{
-    const length=nameInput.value.length;
-    nameCount.textContent=`${length} ${length===1?"character":"characters"}`;
+    const remaining=30-nameInput.value.length;
+    nameCount.textContent=`${remaining} characters remaining`;
 
     if(nameInput.value.trim().length>=3){
         nameError.textContent="";
     }
 });
-
 emailInput.addEventListener("input",()=>{
     if(/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailInput.value.trim())){
         emailError.textContent="";
