@@ -9,7 +9,7 @@
 <body>
     <header>
         <div class="box title">
-            <h1>Hitms Admission Form</h1>
+            <h1>Hitms Admission Form Muhammad Muneeb 24BSSSW062</h1>
         </div>
         <div class="box logo">
             <img src="HITMS transparent background logo.png" alt="HITMS Logo">
@@ -24,8 +24,8 @@
                 <div class="line1">
                     <div class="name">
                         <label for="name">Full Name</label>
-                        <input type="text" id="name" name="name">
-                        <small id="nameCount" class="hint">0 characters</small>
+                        <input type="text" id="name" name="name" maxlength="30">
+                        <small id="nameCount" class="hint">30 characters remaining</small>
                         <span id="nameError" class="error-text" aria-live="polite"></span>
                     </div>
                     <div class="email">
@@ -54,6 +54,8 @@
                         <input type="password" id="confirmpassword" name="confirmpassword">
                         <span id="confirmPasswordError" class="error-text" aria-live="polite"></span>
                     </div>
+
+                    
                     <div class="degree">
                         <label for="degree">Degree Program</label>
                         <select name="degree" id="degree">
@@ -68,7 +70,6 @@
                         <span id="degreeError" class="error-text" aria-live="polite"></span>
                     </div>
                 </div>
-
                 <div class="line4">
                     <div class="terms-row">
                         <input type="checkbox" name="terms" id="terms">
