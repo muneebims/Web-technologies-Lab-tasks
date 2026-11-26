@@ -18,16 +18,10 @@ form.addEventListener("submit", (e)=>{
         document.getElementById("password").focus();
         // document.querySelector("#status").textContent="password not matched"
     }
-    // if(!terms){
-    //     alert("accept terms")
-    //     // document.querySelector("#status").append="!Please accept terms and conditions"
-    // }
+    
     else{
         // now store data to mysql 
     }
 
-    // console.log(name)
-    // console.log(email)
-    // console.log(contact)
-    // console.log(degree)
+    
 })
